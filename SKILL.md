@@ -26,7 +26,7 @@ Do not use this skill for:
 ## Workflow
 
 1. Start with `references/rebuild-framework.md`.
-   Use the `Claimed Constraints -> Real Constraints -> Rebuilt Options -> Kill Criteria -> Cheapest Test` flow.
+   Use the `Claimed Constraints -> Real Constraints -> Rebuilt Options -> Kill Criteria -> Cheapest Test` flow and the fake-constraint detector.
 2. If the question is domain-specific, read `references/domain-adapters.md`.
 3. If the case is messy or prone to fake contrarianism, read `references/worked-examples.md`.
 4. Use `references/foundations.md` only when you need the historical or conceptual roots.

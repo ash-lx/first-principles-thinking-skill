@@ -42,6 +42,26 @@ Then separate them:
 
 This is often where the decision unlocks.
 
+## Fake Constraint Detector
+
+Treat a constraint as suspicious when it mostly sounds like:
+
+- legacy habit
+- prestige signaling
+- competitor mimicry
+- internal politics
+- fear of rework with no real estimate
+- "serious companies do it this way"
+
+Quick test:
+
+1. What breaks if we ignore this constraint for 2 weeks?
+2. Who is actually harmed?
+3. Is the harm real, measurable, and near-term?
+4. Would a smaller team starting fresh keep this rule?
+
+If the answers are vague, it is probably not a hard constraint.
+
 ## Sort Claims Into Buckets
 
 For each important claim, decide whether it is:

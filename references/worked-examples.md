@@ -113,6 +113,45 @@ Example output:
 - `Smallest Next Step`
   - define the concrete threshold that would justify the heavier design
 
+## 4. Process Scaling vs Process Theater
+
+Situation:
+`The team is growing quickly and assumes it needs more ceremonies, more approvals, and more documentation to stay aligned.`
+
+Example output:
+
+- `Decision`
+  - Should the team add more process layers as it scales, or simplify and keep only the controls tied to real risk and coordination needs?
+
+- `Known Truths`
+  - more people create more coordination overhead
+  - shipping speed is already slowing
+  - ownership is blurry
+
+- `Assumptions To Challenge`
+  - mature teams need more ceremony by default
+  - detailed status docs create alignment
+  - more approvals reduce risk more than they add delay
+
+- `What Is Convention vs Constraint`
+  - convention: scaling means looking more like a big company
+  - constraint: the team does need clear ownership and lightweight visibility
+
+- `Options Rebuilt From Fundamentals`
+  - add more ceremony and approvals
+  - simplify to one owner per initiative and one lightweight review loop
+  - split process by risk so only high-risk work gets extra control
+
+- `Kill Criteria`
+  - reject simplification if quality collapses or leaders lose visibility
+  - reject added process if cycle time keeps rising without better control
+
+- `Recommendation`
+  - simplify by default and add heavier process only for clearly defined high-risk work
+
+- `Smallest Next Step`
+  - remove one approval layer for 2 weeks and replace detailed status docs with a single decision-oriented update
+
 ## 4. Pricing By Market Analogy vs Pricing By Value
 
 Situation:

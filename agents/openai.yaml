@@ -1,7 +1,7 @@
 interface:
   display_name: "First Principles Thinking"
   short_description: "Separate real constraints from inherited ones and rebuild the decision"
-  default_prompt: "Use $first-principles-thinking to identify the claimed constraints, the real constraints, the rebuilt options, and the cheapest next test."
+  default_prompt: "Use $first-principles-thinking to identify the claimed constraints, fake constraints, real constraints, rebuilt options, and the cheapest next test."
 
 policy:
   allow_implicit_invocation: false
