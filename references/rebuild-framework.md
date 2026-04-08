@@ -6,6 +6,19 @@ Break a decision down to defendable basics, separate conventions from realities,
 
 The point is not to sound smarter. The point is to get to a better decision.
 
+## Core Sequence
+
+Use this sequence:
+
+1. `Decision`
+2. `Claimed constraints`
+3. `Real constraints`
+4. `Rebuilt options`
+5. `Kill criteria`
+6. `Cheapest test`
+
+This gives the skill a concrete edge over vague "challenge assumptions" advice.
+
 ## Required Questions
 
 Before rebuilding, define:
@@ -15,6 +28,19 @@ Before rebuilding, define:
 - the time horizon
 - what success looks like
 - what failure looks like
+
+If these are missing, state reasonable assumptions and proceed.
+
+## Claimed vs Real Constraints
+
+List the constraints people talk about first.
+
+Then separate them:
+
+- `real constraint`: must be respected for the decision to work
+- `claimed constraint`: widely believed, but may just be habit, prestige, precedent, or fear
+
+This is often where the decision unlocks.
 
 ## Sort Claims Into Buckets
 
@@ -37,6 +63,20 @@ Once the buckets are clear:
 3. rebuild 2-4 options from the truths
 4. stress-test each option for fragility, hidden dependencies, and reversibility
 
+## Kill Criteria
+
+For the leading option, state what would make you reject it.
+
+Examples:
+
+- cost crosses a threshold
+- adoption stays below a threshold
+- a dependency cannot be controlled
+- a regulation or security requirement blocks the path
+- a cheaper option reaches the same goal
+
+This prevents elegant but fragile recommendations.
+
 ## Good Output
 
 A good answer usually says:
@@ -46,6 +86,7 @@ A good answer usually says:
 - what options become visible once the fake constraints are removed
 - which option currently wins
 - what the cheapest next test is
+- what would kill the chosen option
 
 ## Failure Modes
 

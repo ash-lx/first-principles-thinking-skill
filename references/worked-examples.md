@@ -7,31 +7,111 @@ Use these when the right move is not obvious.
 Situation:
 `The team assumes we need to build this internally because it feels strategic.`
 
-- Better first-principles move:
-  - define what is actually core
-  - separate differentiation from control from ego
-- Common answer:
-  - buy the commodity layer
-  - build only the narrow differentiating part
+Example output:
+
+- `Decision`
+  - Should we build this capability ourselves or buy the commodity layer and own only the differentiating part?
+
+- `Known Truths`
+  - the team is small
+  - delivery speed matters
+  - the capability is important, but not every layer is differentiating
+
+- `Assumptions To Challenge`
+  - "important" means "must build"
+  - buying means surrendering strategic control
+
+- `What Is Convention vs Constraint`
+  - convention: strategic products build everything themselves
+  - constraint: the team only has finite time and maintenance capacity
+
+- `Options Rebuilt From Fundamentals`
+  - build everything
+  - buy the commodity layer and build the differentiating layer
+  - buy now and revisit only if control pain becomes real
+
+- `Kill Criteria`
+  - reject the build-everything path if it delays delivery materially without clear strategic upside
+
+- `Recommendation`
+  - buy the commodity layer and build only the thin differentiated layer
+
+- `Smallest Next Step`
+  - map which pieces are true differentiators and estimate build-versus-buy cost this week
 
 ## 2. Roadmap Tradition vs Actual User Need
 
 Situation:
 `This feature is on the roadmap because competitors have it.`
 
-- Better first-principles move:
-  - ask what user need the feature actually solves
-  - ask whether there is a simpler way to solve that same need
+Example output:
+
+- `Decision`
+  - Should we build the competitor-matching feature, or solve the underlying user problem another way?
+
+- `Known Truths`
+  - competitors have the feature
+  - users may have the underlying need
+  - feature parity is not the same as value parity
+
+- `Assumptions To Challenge`
+  - "competitors have it" means "we need it"
+  - users want the same implementation rather than the same outcome
+
+- `What Is Convention vs Constraint`
+  - convention: mature products converge on the same feature set
+  - constraint: users need the job done with acceptable effort
+
+- `Options Rebuilt From Fundamentals`
+  - copy the feature
+  - solve the same user need with a simpler flow
+  - do nothing if the need is weak or rare
+
+- `Kill Criteria`
+  - reject the copycat feature if user evidence is weak or a simpler path works
+
+- `Recommendation`
+  - validate the user need directly and prefer the simplest solution that solves it
+
+- `Smallest Next Step`
+  - interview recent users and map the actual job they are trying to complete
 
 ## 3. Architecture Habit vs Current Reality
 
 Situation:
 `We need this complex architecture because serious systems usually look like this.`
 
-- Better first-principles move:
-  - separate current scale, reliability, and team constraints from prestige architecture
-- Common answer:
-  - keep the simpler design until the real load-bearing constraint appears
+Example output:
+
+- `Decision`
+  - Should we add a more complex architecture now or keep the simpler design until a real constraint appears?
+
+- `Known Truths`
+  - the system has current scale and reliability requirements
+  - complexity has maintenance cost
+  - future scale is uncertain
+
+- `Assumptions To Challenge`
+  - serious systems must look complex early
+  - rework later will definitely cost more than restraint now
+
+- `What Is Convention vs Constraint`
+  - convention: architecture should signal ambition
+  - constraint: the system must meet today’s load, reliability, and team-capacity limits
+
+- `Options Rebuilt From Fundamentals`
+  - build the complex target architecture now
+  - keep the simple design and patch the real bottlenecks
+  - add only one abstraction around the proven hot path
+
+- `Kill Criteria`
+  - reject the heavier architecture if it solves no current bottleneck or creates more maintenance than value
+
+- `Recommendation`
+  - keep the simpler design until the load-bearing constraint is real
+
+- `Smallest Next Step`
+  - define the concrete threshold that would justify the heavier design
 
 ## 4. Pricing By Market Analogy vs Pricing By Value
 

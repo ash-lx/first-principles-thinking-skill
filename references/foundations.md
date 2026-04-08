@@ -44,3 +44,17 @@ This method gets abused when people:
 - build false certainty on weak fundamentals
 
 Good first-principles thinking is disciplined, not performative.
+
+## What Makes This Skill Worth Using
+
+The edge is not just `challenge assumptions`.
+
+The edge is making the decision walk through:
+
+- claimed constraints
+- real constraints
+- rebuilt options
+- kill criteria
+- cheapest test
+
+That structure helps turn abstract first-principles talk into a decision tool.
